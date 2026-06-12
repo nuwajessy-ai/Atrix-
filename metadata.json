@@ -1,0 +1,8 @@
+{
+  "name": "Atrix",
+  "description": "Premium AI-powered Business Intelligence platform that helps business owners understand, predict, and grow their business with Smarter Decisions every day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
